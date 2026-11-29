@@ -17,7 +17,7 @@ The Chinese translation has been officially released. See the [release video](ht
     * Python 3.9 or newer.
     * [Mesen](https://www.mesen.ca/) (tested with MesenCE-2.2.1).
 * **Core BIOS**: bring your own Japanese, DRM-free BS-X BIOS firmware, e.g. `BS-X BIOS (Japan) [No DRM].sfc`.
-* **Broadcast data**: the `bstantei/` folder (the plaza `0/`, the three chapters `1/` `2/` `3/`, and `wav/`). Bring your own and put it in the Mesen root folder (sitting next to this program is fine).
+* **Broadcast data**: the `bstantei/` folder (the town `0/`, the three chapters `1/` `2/` `3/`, and `wav/`). Bring your own and put it in the Mesen root folder (sitting next to this program is fine).
 
 ## Build & Run
 
