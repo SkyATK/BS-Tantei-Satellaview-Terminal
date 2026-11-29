@@ -17,7 +17,7 @@
     * Python 3.9 或更高版本。
     * [Mesen 模拟器](https://www.mesen.ca/)（本项目的测试版本为 MesenCE-2.2.1 ）。
 * **核心 BIOS**：自备日文无DRM版本的 BS-X BIOS 固件，例如 `BS-X BIOS (Japan) [No DRM].sfc`。
-* **广播数据**：`bstantei/` 目录（广场 `0/`、三篇 `1/` `2/` `3/` 与 `wav/`），请自备并放在 Mesen 模拟器根目录（与本程序同级即可）。
+* **广播数据**：`bstantei/` 目录（城镇 `0/`、三篇 `1/` `2/` `3/` 与 `wav/`），请自备并放在 Mesen 模拟器根目录（与本程序同级即可）。
 
 ## 构建流程
 
