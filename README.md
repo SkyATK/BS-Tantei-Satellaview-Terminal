@@ -8,6 +8,8 @@
 
 《BS侦探俱乐部 \~雪中消失的过去\~》为纯 SoundLink 游戏，相较于《BS塞尔达传说》不再提供“视频遮罩"与"结算单"等内容，但由于游戏中篇存在游戏内发音场景，仍需要额外的Lua脚本进行捕获。
 
+汉化已正式发布：[发布视频](https://www.bilibili.com/video/BV1NA1uzwErf)、[前篇录像](https://www.bilibili.com/video/BV1v2sG6oE5f/)、[中篇录像](https://www.bilibili.com/video/BV1EisH6sEH9/)、[后篇录像](https://www.bilibili.com/video/BV13QsH65EGH/)
+
 ## 使用要求
 
 * **软件环境**：
