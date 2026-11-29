@@ -8,7 +8,7 @@ This project is based on [BS-Zelda-Satellaview-Terminal](https://github.com/kiri
 
 *BS Tantei Club: Yuki ni Kieta Kako* is a SoundLink-only title. Compared with *BS The Legend of Zelda* it no longer provides a "video overlay" or a "results screen", but the Chuuhen chapter does contain in-game sound scenes, which still need an extra Lua script to catch.
 
-The Chinese translation has been officially released — see the [release video](https://www.bilibili.com/video/BV1NA1uzwErf), [Zenhen playthrough](https://www.bilibili.com/video/BV1v2sG6oE5f/), [Chuuhen playthrough](https://www.bilibili.com/video/BV1EisH6sEH9/) and [Kouhen playthrough](https://www.bilibili.com/video/BV13QsH65EGH/) (a BiliBili account may be required).
+The Chinese translation has been officially released. See the [release video](https://www.bilibili.com/video/BV1NA1uzwErf), [Zenhen playthrough](https://www.bilibili.com/video/BV1v2sG6oE5f/), [Chuuhen playthrough](https://www.bilibili.com/video/BV1EisH6sEH9/) and [Kouhen playthrough](https://www.bilibili.com/video/BV13QsH65EGH/) (a BiliBili account may be required).
 
 ## Requirements
 
