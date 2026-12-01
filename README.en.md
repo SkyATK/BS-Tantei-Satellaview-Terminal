@@ -36,7 +36,7 @@ The Chinese translation has been officially released. See the [release video](ht
    * `Mesen.exe` in the same folder is detected automatically. The detected result and the BIOS path are shown as one read-only field each (`Mesen` / `BIOS`) under "Monitor panel / Advanced settings".
    * On first use a character must be created first: follow the flow to create the character, and close the Mesen window only after you have entered the town. After that you can push broadcast data.
    * Choose the chapter to push: **Zenhen / Chuuhen / Kouhen**.
-   * 简体中文 / English can be switched at the bottom-right of "Monitor panel / Advanced settings".
+   * The UI language follows your system language by default (Simplified/Traditional Chinese → 简体中文, anything else → English); it can also be switched at the bottom-right of "Monitor panel / Advanced settings".
    * Press the Step 3 button and the program launches Mesen itself; for Chuuhen it also loads the Lua script. When the clock reaches **18:00:00** the push fires, the audio starts, and the game goes on air.
 
 4. **Notes**:

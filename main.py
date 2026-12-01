@@ -28,12 +28,29 @@ from tkinter import (Tk, Label, Frame, Button, Checkbutton, Entry, Spinbox, Canv
                      StringVar, BooleanVar, Text, filedialog, messagebox, TclError)
 import tkinter.font as tkfont
 
+def detect_system_lang():
+    """按系统界面语言决定默认界面语言：中文（简体/繁体/港/新/澳）→ zh，其它 → en。"""
+    try:
+        langid = int(ctypes.windll.kernel32.GetUserDefaultUILanguage())
+    except (AttributeError, OSError, TypeError, ValueError):
+        langid = 0
+    if langid > 0:
+        # LANGID 低 10 位为主语言 ID；0x04 = LANG_CHINESE，
+        # 覆盖 zh-CN 0x0804 / zh-TW 0x0404 / zh-HK 0x0C04 / zh-SG 0x1004 / zh-MO 0x1404
+        return "zh" if (langid & 0x3FF) == 0x04 else "en"
+    for var in ("LC_ALL", "LC_MESSAGES", "LANG"):
+        val = (os.environ.get(var) or "").strip().lower()
+        if val:
+            return "zh" if val.startswith("zh") else "en"
+    return "en"
+
 LANG_DEFAULT = "zh"
+LANG_AUTO = detect_system_lang()
 LANG_CODES = ("zh", "en")
 LANG_LABELS = {"zh": "简体中文", "en": "English"}
 _TEXTS = {
-    "app.title": {"zh": "Satellaview Terminal · BS 侦探俱乐部 1.03",
-                  "en": "Satellaview Terminal · BS Tantei Club 1.03"},
+    "app.title": {"zh": "Satellaview Terminal · BS 侦探俱乐部 1.04",
+                  "en": "Satellaview Terminal · BS Tantei Club 1.04"},
     "ui.clock_title": {"zh": "虚拟广播时钟", "en": "Virtual broadcast clock"},
     "ui.chapter_label": {"zh": "推送篇章：", "en": "Chapter to push:"},
     "ui.monitor_toggle": {"zh": "显示监视面板 / 高级设置", "en": "Show monitor panel / advanced settings"},
@@ -1093,7 +1110,7 @@ class TanteiTerminal:
         self.cfg = load_config()
         for _legacy in ("buffer", "scene_exits", "mute_enabled", "boot_seconds"):
             self.cfg.pop(_legacy, None)
-        set_lang(self.cfg.get("lang") or LANG_DEFAULT)
+        set_lang(self.cfg.get("lang") or LANG_AUTO)
 
         self.mesen_path = ""
         self.mesen_dir = ""
